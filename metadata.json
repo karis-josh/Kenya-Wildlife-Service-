@@ -1,0 +1,8 @@
+{
+  "name": "Kenya Wildlife Service (KWS) - Digital Gateway",
+  "description": "A comprehensive portal for the Kenya Wildlife Service, featuring information on national parks, conservation efforts, and a Gemini-powered AI Wildlife Expert to assist visitors.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
